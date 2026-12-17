@@ -1,0 +1,25 @@
+import {
+  "xlz-star/moonbow/kit/editor",
+  "local/mdp/desktop",
+  "xlz-star/scrollsync",
+  "moonbitlang/core/env",
+  "moonbitlang/core/encoding/hex",
+  "moonbitlang/core/encoding/utf8",
+  "moonbitlang/core/json",
+  "moonbitlang/x/fs",
+  "moonbitstack/moonmd",
+  "xlz-star/moonbow/icons",
+  "xlz-star/moonbow/kit",
+  "xlz-star/moonbow/markdown",
+  "xlz-star/moonbow/text",
+  "xlz-star/moonbow/scene",
+  "xlz-star/moonbow/ui",
+}
+
+import {
+  "xlz-star/moonbow/gpu",
+  "moonbitstack/moonimage/png",
+  "moonbitstack/moonimage/raster",
+} for "wbtest"
+
+supported_targets = "native"

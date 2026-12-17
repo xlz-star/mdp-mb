@@ -1,0 +1,5 @@
+import {
+  "xlz-star/moonbow/ui",
+}
+
+supported_targets = "native"

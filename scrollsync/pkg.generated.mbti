@@ -1,0 +1,21 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "xlz-star/scrollsync"
+
+import {
+  "xlz-star/moonbow/ui",
+}
+
+// Values
+
+// Errors
+
+// Types and methods
+pub struct Pair {
+  // private fields
+}
+pub fn Pair::new() -> Self
+pub fn Pair::sync(Self, @ui.ScrollHandle, @ui.ScrollHandle, Array[Float], Array[Float]) -> Unit
+
+// Type aliases
+
+// Traits

@@ -1,0 +1,26 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "local/mdp/app"
+
+import {
+  "xlz-star/moonbow/scene",
+  "xlz-star/moonbow/ui",
+}
+
+// Values
+pub let background : @scene.Rgba
+
+pub fn initial_size() -> (Float, Float)
+
+pub fn mount(@ui.Window, @ui.App) -> Unit
+
+pub fn mount_desktop(@ui.Window, @ui.App) -> Unit
+
+pub fn shutdown() -> Unit
+
+// Errors
+
+// Types and methods
+
+// Type aliases
+
+// Traits

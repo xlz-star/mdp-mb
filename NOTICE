@@ -1,0 +1,29 @@
+mdp for Moonbow
+
+Based on Eric Hamiter's mdp, https://github.com/ehamiter/mdp/tree/6368a4fa.
+Copyright (c) 2026 Eric Hamiter. See LICENSE for the complete MIT terms.
+The application was rewritten in MoonBit for Moonbow. The source editor,
+scroll mapping, document management, responsive UI, preferences and native
+hooks are new implementations. Desktop windows share a single event loop
+and support multiple tabs. Preferences use a separate mdp-moonbow
+folder. Original artwork, themes and Edlo are not included.
+
+The MIT components xlz-star/scrollsync, xlz-star/editing and justjavac/dialog
+are covered by LICENSE, LICENSE-notepad and LICENSE-dialog.
+
+The following modules are resolved by Mooncakes. Retain the accompanying
+licenses and notices when redistributing binaries.
+
+Apache License 2.0 (licenses/Apache-2.0)
+  xlz-star/moonbow 0.6.0, including chicle, window, moon_cosmic and moon_swash
+  moonbitlang/x 0.5.9
+  moonbit-community/unicode-segmentation 0.8.1, unicode-data, clipboard, piediff
+  moonbitstack/moonmd 0.2.1, moonimage 0.2.1, moonbase, mooncrypt, moondate,
+  moonrgba, moonseed, moonzip
+  Milky2018/css, moon_skrifa, moon_swash, moon_yazi, moon_zeno, svg, wgpu_mbt,
+  windowing and xml. See licenses/css-NOTICE and licenses/svg-NOTICE.
+
+Other notices included in licenses/
+  bobzhang/codemirror-lang 0.1.1 and moonbit-community/yaml (MIT)
+  Lucide icons (ISC and MIT for Feather-derived icons)
+  Wuffs (MIT option) and Flutter rendering code (BSD-3-Clause)
