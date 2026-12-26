@@ -9,7 +9,7 @@ description = "A MoonBit / Moonbow adaptation of Eric Hamiter's mdp (ehamiter/md
 preferred_target = "native"
 
 import {
-  "xlz-star/moonbow@0.6.0",
+  "xlz-star/moonbow@0.13.0",
   "xlz-star/scrollsync@0.1.0",
   "moonbitlang/x@0.5.9",
   "moonbitstack/moonmd@0.2.1",

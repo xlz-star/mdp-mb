@@ -9,5 +9,5 @@ description = "Synchronize Moonbow scroll handles using paired document block po
 preferred_target = "native"
 
 import {
-  "xlz-star/moonbow@0.5.2",
+  "xlz-star/moonbow@0.13.0",
 }

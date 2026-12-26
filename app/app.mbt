@@ -372,6 +372,7 @@ impl @ui.Render for Workspace with fn render(self, w, cx) {
       line=p.line,
       active=p.accent,
       hover=p.hover,
+      window=w,
     )
     if vertical {
       ph = rest
